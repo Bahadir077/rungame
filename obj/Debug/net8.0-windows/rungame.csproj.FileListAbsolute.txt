@@ -1,0 +1,17 @@
+C:\Users\User\OneDrive\Desktop\muasirproq\rungame\rungame\bin\Debug\net8.0-windows\rungame.exe
+C:\Users\User\OneDrive\Desktop\muasirproq\rungame\rungame\bin\Debug\net8.0-windows\rungame.deps.json
+C:\Users\User\OneDrive\Desktop\muasirproq\rungame\rungame\bin\Debug\net8.0-windows\rungame.runtimeconfig.json
+C:\Users\User\OneDrive\Desktop\muasirproq\rungame\rungame\bin\Debug\net8.0-windows\rungame.dll
+C:\Users\User\OneDrive\Desktop\muasirproq\rungame\rungame\bin\Debug\net8.0-windows\rungame.pdb
+C:\Users\User\OneDrive\Desktop\muasirproq\rungame\rungame\obj\Debug\net8.0-windows\rungame.Form1.resources
+C:\Users\User\OneDrive\Desktop\muasirproq\rungame\rungame\obj\Debug\net8.0-windows\rungame.Properties.Resources.resources
+C:\Users\User\OneDrive\Desktop\muasirproq\rungame\rungame\obj\Debug\net8.0-windows\rungame.csproj.GenerateResource.cache
+C:\Users\User\OneDrive\Desktop\muasirproq\rungame\rungame\obj\Debug\net8.0-windows\rungame.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\OneDrive\Desktop\muasirproq\rungame\rungame\obj\Debug\net8.0-windows\rungame.AssemblyInfoInputs.cache
+C:\Users\User\OneDrive\Desktop\muasirproq\rungame\rungame\obj\Debug\net8.0-windows\rungame.AssemblyInfo.cs
+C:\Users\User\OneDrive\Desktop\muasirproq\rungame\rungame\obj\Debug\net8.0-windows\rungame.csproj.CoreCompileInputs.cache
+C:\Users\User\OneDrive\Desktop\muasirproq\rungame\rungame\obj\Debug\net8.0-windows\rungame.dll
+C:\Users\User\OneDrive\Desktop\muasirproq\rungame\rungame\obj\Debug\net8.0-windows\refint\rungame.dll
+C:\Users\User\OneDrive\Desktop\muasirproq\rungame\rungame\obj\Debug\net8.0-windows\rungame.pdb
+C:\Users\User\OneDrive\Desktop\muasirproq\rungame\rungame\obj\Debug\net8.0-windows\rungame.genruntimeconfig.cache
+C:\Users\User\OneDrive\Desktop\muasirproq\rungame\rungame\obj\Debug\net8.0-windows\ref\rungame.dll
